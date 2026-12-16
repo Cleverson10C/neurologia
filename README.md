@@ -7,7 +7,7 @@
 
 ## 📋 Sobre o projeto
 
-Landing page voltada à neurologia e ao neurodesenvolvimento, desenvolvida para apresentar uma identidade profissional acolhedora, organizar informações sobre áreas de atendimento e facilitar a navegação até o agendamento de consultas.
+Landing page de telemedicina em neurologia e neurodesenvolvimento. A página apresenta as três etapas da consulta online, as áreas de atendimento e perguntas frequentes. A organização foi inspirada na [página de telemedicina da Neurológica](https://www.neurologica.com.br/telemedicina-consulta-online-com-neurologista/).
 
 O projeto integra meu portfólio de desenvolvimento web e demonstra a aplicação de HTML, CSS e JavaScript na construção de interfaces modernas, responsivas e intuitivas.
 
@@ -42,60 +42,65 @@ O projeto integra meu portfólio de desenvolvimento web e demonstra a aplicaçã
 
 ## 🎨 Design e experiência do usuário
 
-A identidade visual utiliza tons de verde sálvia, bege e branco, buscando transmitir tranquilidade e acolhimento. A organização do conteúdo prioriza hierarquia visual, legibilidade e acesso rápido às principais ações.
+A identidade visual utiliza tons de turquesa, azul e branco, buscando transmitir tranquilidade e acolhimento. A organização do conteúdo prioriza hierarquia visual, legibilidade e acesso rápido às principais ações.
 
-## 🛠️ Tecnologias utilizadas
+### Fotografias
 
-| Tecnologia | Aplicação |
+As três fotografias ficam em `img/` e preservam o enquadramento sem rostos visíveis. A imagem de abertura tem prioridade de carregamento e as duas fotos em WebP usam carregamento sob demanda.
+
+| Uso | Autor e foto original |
 | --- | --- |
-| HTML5 | Estrutura e conteúdo da página |
-| CSS3 | Estilização, layout e responsividade |
-| JavaScript | Interações e comportamento da interface |
-| GitHub Pages | Opção de hospedagem estática |
+| Abertura | [Unsplash · Profissional com celular](https://images.unsplash.com/photo-1576091160399-112ba8d25d1d) |
+| Abordagem | [Kaboompics · Acolhimento na consulta](https://www.pexels.com/photo/a-doctor-and-patient-doing-handshake-5206923/) |
+| Neurodesenvolvimento | [Ivan S · Brincadeira com blocos de madeira](https://www.pexels.com/photo/kid-playing-wooden-toys-8504533/) |
 
-## 📁 Estrutura do projeto
+As imagens são ilustrativas. Consulte as licenças do [Pexels](https://www.pexels.com/license/) e do [Unsplash](https://unsplash.com/license) para reutilizá-las.
+
+### Animações e acessibilidade
+
+- A sequência de abertura usa uma timeline do GSAP para apresentar a foto, o título, as ações de navegação.
+- O ScrollTrigger anima os grupos de conteúdo uma vez ao entrarem na tela.
+- A preferência de movimento reduzido do sistema desativa as animações e a rolagem suave.
+- A página mantém os textos, os cartões e a navegação disponíveis se as bibliotecas de animação falharem.
+
+## Tecnologias e estrutura
+
+O site usa HTML, CSS e JavaScript. As cópias locais do [GSAP 3.13.0 e do ScrollTrigger](https://gsap.com/docs/v3/) permitem executar as animações offline. O desenvolvimento seguiu as [skills oficiais do GSAP](https://github.com/greensock/gsap-skills).
 
 ```text
-neurologia-demo/
-├── index.html    # Estrutura, estilos e scripts da aplicação
-└── README.md     # Documentação do projeto
+neurologia/
+├── index.html
+├── css/
+│   └── style.css
+├── img/
+│   ├── acolhimento.webp
+│   ├── desenvolvimento.webp
+│   └── teleconsulta.jpg
+├── js/
+│   ├── script.js
+│   └── vendor/
+│       ├── gsap.min.js
+│       └── ScrollTrigger.min.js
+└── README.md
 ```
 
-Os estilos e scripts estão incorporados ao arquivo HTML, simplificando a execução e a publicação.
+## Como executar localmente
 
-## 🚀 Como executar localmente
+Abra `neurologia/index.html` no navegador. Não há etapa de compilação ou instalação de pacotes.
 
-### Pré-requisitos
-
-- Navegador web atualizado.
-- Git (opcional, para clonar o repositório).
-
-Após criar o repositório com o nome `neurologia-demo`, execute:
-
-```bash
-git clone https://github.com/Cleverson10C/neurologia-demo.git
-cd neurologia-demo
-```
-
-Abra o arquivo `index.html` no navegador. Não é necessário instalar dependências.
-
-Opcionalmente, com Python instalado, inicie um servidor local:
+Para testar por HTTP, abra o terminal na pasta que contém `index.html` e execute com Python instalado.
 
 ```bash
 python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000`.
+Acesse [localhost:8000](http://localhost:8000).
 
-## 🌐 Publicação
+## Publicação no GitHub Pages
 
-O projeto pode ser publicado gratuitamente pelo GitHub Pages:
-
-1. Envie o `index.html` e o `README.md` para a raiz do repositório.
-2. Acesse **Settings → Pages**.
-3. Em **Source**, selecione **Deploy from a branch**.
-4. Selecione a branch `main` e a pasta `/(root)`.
-5. Clique em **Save** e aguarde a publicação.
+1. Coloque o conteúdo de `neurologia/` na raiz do repositório, mantendo as pastas `css/`, `img/` e `js/` ao lado de `index.html`.
+2. Em **Settings → Pages**, selecione **Deploy from a branch**.
+3. Escolha a branch `main` e a pasta `/(root)`, depois clique em **Save**.
 
 ## 📌 Escopo e limitações
 
