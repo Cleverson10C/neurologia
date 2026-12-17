@@ -1,7 +1,7 @@
 # 🧠 Neurologia | Landing Page
 
 <p align="center">
-  <a href="img/teleconsulta.jpg"><img src="img/teleconsulta.jpg" alt="Profissional de jaleco e estetoscópio usando um celular" width="85%"></a>
+  <a href="docs/images/pagina-inicial.webp"><img src="docs/images/pagina-inicial.webp" alt="Página inicial do site de Neurologia com cabeçalho, menu e apresentação da teleconsulta" width="100%"></a>
 </p>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
