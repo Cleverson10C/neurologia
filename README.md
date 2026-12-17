@@ -7,9 +7,16 @@
 
 ## 📋 Sobre o projeto
 
-Landing page de telemedicina em neurologia e neurodesenvolvimento. A página apresenta as três etapas da consulta online, as áreas de atendimento e perguntas frequentes. A organização foi inspirada na [página de telemedicina da Neurológica](https://www.neurologica.com.br/telemedicina-consulta-online-com-neurologista/).
+A **Landing Page de Neurologia** apresenta o atendimento por telemedicina em neurologia e neurodesenvolvimento, com conteúdo pensado para quem está conhecendo a consulta online.
 
-O projeto integra meu portfólio de desenvolvimento web e demonstra a aplicação de HTML, CSS e JavaScript na construção de interfaces modernas, responsivas e intuitivas.
+### Como funciona na prática
+
+1. A página explica como escolher um horário, preparar o dispositivo e entrar na chamada. Também reúne áreas de atendimento e perguntas frequentes.
+2. Os botões abrem uma demonstração do fluxo de agendamento, com campos de exemplo para o visitante conhecer a interface.
+
+### Como o projeto é construído
+
+A página usa HTML, CSS e JavaScript, com animações em GSAP e suporte à preferência de movimento reduzido. O conteúdo foi inspirado na [página de telemedicina da Neurológica](https://www.neurologica.com.br/telemedicina-consulta-online-com-neurologista/).
 
 ## 🎯 Objetivos
 
