@@ -80,19 +80,22 @@ O site usa HTML, CSS e JavaScript. As cópias locais do [GSAP 3.13.0 e do Scroll
 
 ```text
 neurologia/
-├── index.html
-├── css/
-│   └── style.css
-├── img/
-│   ├── acolhimento.webp
-│   ├── desenvolvimento.webp
-│   └── teleconsulta.jpg
-├── js/
-│   ├── script.js
-│   └── vendor/
-│       ├── gsap.min.js
-│       └── ScrollTrigger.min.js
-└── README.md
+├── index.html                    # Estrutura da página de telemedicina e do agendamento demonstrativo
+├── css/                          # Estilos da página
+│   └── style.css                 # Layout, identidade visual e responsividade
+├── img/                          # Fotografias usadas no site
+│   ├── acolhimento.webp          # Foto da seção sobre o atendimento
+│   ├── desenvolvimento.webp      # Foto da seção de neurodesenvolvimento
+│   └── teleconsulta.jpg          # Foto da abertura sobre consulta online
+├── js/                           # Scripts da página
+│   ├── script.js                 # Interações da página e animações
+│   └── vendor/                   # Cópias locais das bibliotecas de animação
+│       ├── gsap.min.js           # Biblioteca de animações
+│       └── ScrollTrigger.min.js  # Plugin para animações durante a rolagem
+├── docs/                         # Arquivos de apoio à documentação
+│   └── images/                   # Capturas exibidas no README
+│       └── pagina-inicial.webp   # Captura da página inicial com cabeçalho e menu
+└── README.md                     # Documentação do projeto
 ```
 
 ## Como executar localmente
